@@ -1,3 +1,14 @@
+import SectionTitle from "@/components/SectionTitle";
+import ContactForm from "@/components/ContactForm";
+
 export default function ContactPage() {
-  return <h1 className="text-3xl font-bold">Contact</h1>;
+  return (
+    <div>
+      <SectionTitle
+        title="Contact"
+        subtitle="Have a question or want to work together? Send me a message."
+      />
+      <ContactForm />
+    </div>
+  );
 }
