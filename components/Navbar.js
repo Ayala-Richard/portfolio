@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import ThemeToggle from "@/components/ThemeToggle";
 
 const links = [
   { href: "/", label: "Home" },
@@ -20,22 +21,25 @@ export default function Navbar() {
         <Link href="/" className="text-lg font-bold">
           Richard Ayala
         </Link>
-        <ul className="flex gap-4 text-sm sm:gap-6 sm:text-base">
-          {links.map((link) => (
-            <li key={link.href}>
-              <Link
-                href={link.href}
-                className={
-                  pathname === link.href
-                    ? "font-semibold text-blue-500"
-                    : "opacity-70 hover:opacity-100"
-                }
-              >
-                {link.label}
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <div className="flex items-center gap-4">
+          <ul className="flex gap-4 text-sm sm:gap-6 sm:text-base">
+            {links.map((link) => (
+              <li key={link.href}>
+                <Link
+                  href={link.href}
+                  className={
+                    pathname === link.href
+                      ? "font-semibold text-blue-500"
+                      : "opacity-70 hover:opacity-100"
+                  }
+                >
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <ThemeToggle />
+        </div>
       </nav>
     </header>
   );
