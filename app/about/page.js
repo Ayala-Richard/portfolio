@@ -1,3 +1,4 @@
+import LinkButton from "@/components/LinkButton";
 import SectionTitle from "@/components/SectionTitle";
 import SkillBadge from "@/components/SkillBadge";
 import skills from "@/data/skills";
@@ -15,6 +16,11 @@ const categories = [...new Set(skills.map((skill) => skill.category))];
 export default function AboutPage() {
   return (
     <div className="space-y-12">
+        <section>
+  <SectionTitle title="Resume" subtitle="View it online or save a copy" />
+  <LinkButton href="/resume">View Resume</LinkButton>
+</section>
+
       <section>
         <SectionTitle title="About Me" subtitle="Who I am and what drives me" />
         <p className="max-w-3xl opacity-80">
