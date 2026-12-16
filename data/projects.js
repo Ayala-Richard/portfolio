@@ -8,7 +8,7 @@ const projects = [
     techStack: ["Next.js", "React", "Tailwind CSS", "Vercel"],
     category: "Web",
     githubUrl: "https://github.com/Ayala-Richard/portfolio",
-    liveUrl: "https://portfolio-ayala-richard.vercel.app",
+    
   },
   {
     id: 2,
@@ -24,7 +24,7 @@ const projects = [
     id: 3,
     title: "Fitness Clothing & Accessories",
     description:
-      "Front-end online store for fitness apparel with a product catalog, shopping cart, purchase history, account page and a membership sign-up form.",
+      "Group project: a front-end online store for fitness apparel with a product catalog, shopping cart, purchase history, account page and a membership sign-up form.",
     techStack: ["HTML", "CSS", "JavaScript"],
     category: "Web",
     githubUrl: "https://github.com/Ayala-Richard/fitness-clothing-accessories",
