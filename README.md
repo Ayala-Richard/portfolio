@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Personal Portfolio Website
 
-## Getting Started
+A multi-page personal portfolio built with Next.js (App Router) and Tailwind CSS. It was made as the final project for ADV101 and shows who I am, what I have built and how to contact me.
 
-First, run the development server:
+**Live site:** https://portfolio-ayala-richard.vercel.app
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Features
+
+- Home page with a hero section, avatar and call-to-action buttons
+- About page with education, grouped skills and career goals
+- Projects page with reusable project cards and a category filter
+- Resume page that can be saved as a PDF with the print button
+- Contact form with controlled inputs, validation for empty fields and email format, and success and error messages
+- Dark and light theme toggle that remembers the visitor's choice
+- Responsive layout (mobile, tablet and desktop) with a hamburger menu on small screens
+- Shared navbar and footer with an active-link highlight
+
+## Tech Stack
+
+- Next.js (App Router, JavaScript)
+- React (hooks: `useState`, `useEffect`, `useContext`, `useCallback`)
+- Tailwind CSS
+- Git and GitHub for version control
+- Vercel for hosting
+
+## Project Structure
+
+```
+app/            pages and the root layout (about, projects, contact, resume)
+components/     reusable components (Navbar, Footer, ProjectCard, SkillBadge, ...)
+data/           projects, skills and resume data
+hooks/          custom hooks (reserved for future use)
+public/         images and screenshots
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Screenshots
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### Home
+![Home page of the portfolio](public/screenshots/home.png)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Projects
+![Projects page with category filter](public/screenshots/projects.png)
 
-## Learn More
+### Contact
+![Contact form with validation](public/screenshots/contact.png)
 
-To learn more about Next.js, take a look at the following resources:
+### Dark mode
+![Portfolio in dark mode](public/screenshots/dark-mode.png)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Setup and Run
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+You need [Node.js](https://nodejs.org) (LTS) and npm installed.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Clone the repository:
