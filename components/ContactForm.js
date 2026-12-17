@@ -10,13 +10,11 @@ export default function ContactForm() {
   const [errors, setErrors] = useState({}); // one message per invalid field
   const [status, setStatus] = useState(""); // "", "success" or "error"
 
-  // Runs on every keystroke: updates the field that changed
   function handleChange(event) {
     const { name, value } = event.target;
     setForm({ ...form, [name]: value });
   }
-
-  // Returns an object of error messages (empty object = valid)
+  
   function validate() {
     const newErrors = {};
     if (!form.name.trim()) newErrors.name = "Name is required.";

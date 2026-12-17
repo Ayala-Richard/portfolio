@@ -1,4 +1,3 @@
-// Project data lives here (not in JSX) so pages just map over it
 const projects = [
   {
     id: 1,

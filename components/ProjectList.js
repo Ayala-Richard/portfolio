@@ -4,10 +4,7 @@ import { useState } from "react";
 import ProjectCard from "@/components/ProjectCard";
 
 export default function ProjectList({ projects }) {
-  // selected remembers which category button is active
   const [selected, setSelected] = useState("All");
-
-  // "All" plus each unique category found in the data
   const categories = ["All", ...new Set(projects.map((p) => p.category))];
 
   const visibleProjects =

@@ -14,7 +14,7 @@ export default function HomePage() {
         </p>
         <h1 className="mt-2 text-4xl font-bold sm:text-5xl">Richard Ayala</h1>
         <h2 className="mt-2 text-xl text-blue-500 sm:text-2xl">
-          Aspiring Web Developer
+          Aspiring Cybersecurity IT Professional
         </h2>
         <p className="mt-4 max-w-xl opacity-80">
           I build simple, responsive websites with Next.js and Tailwind CSS.

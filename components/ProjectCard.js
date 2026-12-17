@@ -1,4 +1,3 @@
-// One reusable card: all data arrives through props
 export default function ProjectCard({
   title,
   description,

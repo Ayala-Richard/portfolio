@@ -1,4 +1,3 @@
-// Reusable form field: label, input or textarea, and an optional error message
 export default function FormField({
   label,
   name,

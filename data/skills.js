@@ -1,4 +1,3 @@
-// Skills list: rendered with map() using each unique id as the key
 const skills = [
   { id: 1, name: "Java", category: "Programming" },
   { id: 2, name: "JavaScript", category: "Programming" },

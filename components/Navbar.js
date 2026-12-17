@@ -14,10 +14,8 @@ const links = [
 
 export default function Navbar() {
   const pathname = usePathname();
-  // menuOpen controls whether the mobile menu is visible
   const [menuOpen, setMenuOpen] = useState(false);
 
-  // Same highlight rule is used by the desktop and mobile lists
   function linkClass(href) {
     return pathname === href
       ? "font-semibold text-blue-500"

@@ -1,6 +1,5 @@
 import Link from "next/link";
 
-// Reusable button-style link. "primary" is filled, anything else is outlined.
 export default function LinkButton({ href, children, variant = "primary" }) {
   const base = "rounded-lg px-5 py-2.5 text-sm font-semibold transition";
   const styles =

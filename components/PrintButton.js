@@ -1,6 +1,5 @@
 "use client";
 
-// window.print() opens the print dialog, where "Save as PDF" is an option
 export default function PrintButton() {
   return (
     <button

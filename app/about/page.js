@@ -3,14 +3,12 @@ import SectionTitle from "@/components/SectionTitle";
 import SkillBadge from "@/components/SkillBadge";
 import skills from "@/data/skills";
 
-// Draft goals: edit these so they match what you really want
 const careerGoals = [
   "Build a strong foundation in cybersecurity and networking",
   "Earn entry-level IT security certifications",
   "Become a responsible and skilled IT professional",
 ];
 
-// Build a list of unique category names from the skills data
 const categories = [...new Set(skills.map((skill) => skill.category))];
 
 export default function AboutPage() {
