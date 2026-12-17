@@ -3,7 +3,7 @@ const resume = {
   name: "Richard B. Ayala Jr.",
   title: "IT Student | Aspiring Cybersecurity Professional",
   location: "Davao City",
-  email: "ayalachard07@gmail.com", // replace with your real email
+  email: "ayalachard07@gmail.com",
   github: "https://github.com/Ayala-Richard",
   summary:
     "2nd-year BS Information Technology student with a strong interest in cybersecurity, programming and web development. Eager to keep learning, build practical skills and grow into a responsible IT professional.",
